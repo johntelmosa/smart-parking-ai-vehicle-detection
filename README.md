@@ -59,7 +59,6 @@ These thresholds represent the application's current configuration and do not gu
 smart-parking-ai-vehicle-detection/
 │
 ├── README.md
-├── requirements.txt
 │
 ├── application/
 │   └── Smart_Parking_Final_Application.ipynb
